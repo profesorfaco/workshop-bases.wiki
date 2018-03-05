@@ -16,13 +16,11 @@ Un botón CON JavaScript
 
 <p>También se puede incluir o vincular el código JavaScript en el documento HTML, entre etiquetas <code>&lt;script&gt;&lt;/script&gt;</code>.</p>
 
-<p>Así, por ejemplo, puedo encargarle a JavaScript que me recuerde la cifra exacta de Ossandón: "<span id="cifra"></span>".</p>
-
-<p>Para esto, se escribe al terminar el párrafo anterior, después de los dos puntos y entre comillas:</p>
+<p>Así, por ejemplo, puedo encargarle a JavaScript que me recuerde la cifra de Ossandón.</p>
 
 <pre><code>&lt;span id="cifra"&gt;&lt;/span&gt;</code></pre>
 
-<p>Y se incluye en este documento HTML, lo siguiente:</p>
+<p>En un documento HTML vamos a incluir:</p>
 
 <pre><code>&lt;script&gt;<span>
 var a = "Cuatro mil trescientos cuarenta";
