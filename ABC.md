@@ -86,13 +86,13 @@ La perfección a nivel de pixeles es clave en UI.
 
 HTML, CSS, JavaScript y cafeína son claves en FrontEnd. Diseño UC cuenta con un OPR de FrontEnd, se llama Diseño y Nuevos Medios, su sigla es DNO037.
 
-**Corresponde agregar que en los proyectos más complejos, el Front-End (Developer) trabaja apoyándose en el Back-End (Developer), este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un Front-End Gepetto deja a Pinocho listo para que un Back-End Hada Madrina le de vida**.
+**Corresponde agregar que en los proyectos más complejos, el Front-End (Developer) trabaja apoyándose en el Back-End (Developer), este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un Front-End Gepetto deja a Pinocho listo para que un Back-End Hada Madrina le dé vida**.
 
-Difícilmente se puede encontrar a un diseñador en Back-End. Si eso ocurriera, seguro se denominaría Fullstack (Developer), toda vez que le son familiares las facetas del Front-End y del Back-End, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
+Difícilmente se puede encontrar a un diseñador en Back-End. Si eso ocurriera, le convendría denominarse Fullstack (Developer), toda vez que le son familiares las facetas del Front-End y del Back-End, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
 
 Para cerrar, si hacemos una búsqueda en LinkedIn respecto de estos roles, obtenemos lo siguiente:
 
-- Buscando UX Designer, pueden obtener aproximadamente 140.000 resultados a nivel mundial, con 353 en Chile (este número es de una búsqueda que hice el 5 de marzo, en la primera clase del curso; eran 284 en septiembre del año pasado).
+- Buscando UX Designer, pueden obtener aproximadamente 140.000 resultados a nivel mundial, con 353 en Chile (este número resulta de una búsqueda que hice el 5 de marzo, en la primera clase del curso; eran 284 en septiembre del año pasado).
 - Buscando UI Designer, pueden obtener aproximadamente 135.000 resultados a nivel mundial, con 281 en Chile (eran 227…).
 - Buscando Front End Developer, pueden obtener aproximadamente 130.000 resultados a nivel mundial, con 337 en Chile (eran 292…).
 - Buscando Full Stack Developer, pueden obtener aproximadamente 95.000 resultados, con 402 en Chile (eran 276…)
