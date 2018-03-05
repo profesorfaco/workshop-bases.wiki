@@ -1,0 +1,99 @@
+# Introducción
+## La prehistoria
+
+En 1989, trabajando por una mejor manera de intercambiar información entre investigadores del CERN, Tim Berners-Lee desarrolló los tres pilares sobre los que se levanta, hasta hoy en día, la Web:
+
+- el HTML, un lenguaje para describir el contenido de la página web, pero no su funcionalidad;
+- el HTTP, un protocolo para regular las relaciones entre cliente y servidor; y
+- la URL, una referencia para un recurso que puede corresponder a un archivo en un servidor.
+
+En marzo de 2017 la Web cumplió 28 años, pero la ambición por llegar a todo lo ancho del mundo es un año menor. Fue en noviembre de 1990 cuando el mismo Tim Berners-Lee desarrolló WorldWideWeb, el primer navegador Web, el primer sofware que permitía ver páginas Web.
+
+![WorldWideWeb era, en 1990, la única manera de ver y editar la Web.](https://www.w3.org/History/1994/WWW/Journals/CACM/screensnap2_24c.gif)
+
+## La historia
+
+En 1992, aprovechando el millón de computadoras ya conectadas a Internet, Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial.
+
+Luego, en 1994 se realizó la primera conferencia internacional de la WWW. En 1995 la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet.
+
+Con esta potente partida, distintos programadores dislumbraron la necesidad de sumar funcionalidades a lo que era simplemente descripción:
+
+- hubo esfuerzos por crear lenguajes que permitieran ejecutar funciones del lado del servidor, dando origen a lenguajes como PHP; y
+- hubo esfuerzos por crear lenguajes que permitieran ejecutar funciones del lado del cliente, dando origen a lenguajes como JavaScript.
+- En paralelo al desarrollo de funciones, también se proponían modos de mejorar la presentación de las páginas web sin sobrecargar el HTML. La propuesta que se convirtió en estándar fue la de CSS (Cascading Stylesheets), un lenguaje descriptivo permite controlar estilo y formato de las páginas web.
+
+Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de hacer páginas web:
+
+- orientadas a la información, con sitios web como sistema de hipertexto; y
+- orientadas a las tareas, con aplicaciones web como interfaz de software.
+
+![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
+
+Es poco probable que ustedes hayan perdido tiempo cargando algún sitio web hecho en Flash. Es muy probable es que Fotolog, MySpace y Blogger suenen a historias de papás, tíos o hermanos mayores.
+
+Por sus edades, están más cerca de recordar sus primeras aplicaciones móviles para smartphones y tablets. Aplicaciones que permiten, hasta hoy en día, hacer publicaciones tan breves como un clic en “me gusta”, mientras te vas enterando de los estados de tus amigos.
+
+## La actualidad
+
+Las aplicaciones móviles han modificado la manera en que nos relacionamos con los sitios y aplicaciones web. Con esto, la producción web debe:
+
+- responder o adaptarse a la visualización en dispositivos móviles.
+- responder o adaptarse a la interacción descuidada, pero efectiva.
+
+![](http://i.huffpost.com/gen/1758465/images/o-MOM-TEXTING-facebook.jpg)
+
+En la actualidad, nuevos los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar estos roles podemos apoyarnos en las carreras en el área de Diseño en Google (traducción literal):
+
+- **Visual Designer**. Trabaja (Weave) con iconografía, tipografía, color, espacio y textura para ayudar a nuestros usuarios a navegar con éxito por nuestros productos.
+- **Motion Designer**. Utiliza el diseño audiovisual para ayudar a contar la historia de un producto, guiar a nuestros usuarios, mejorar la usabilidad y hacer que las experiencias de nuestros usuarios sean adaptables y divertidas.
+- **Interaction Designer**. Transforma las tareas complejas en diseños intuitivos, accesibles y fáciles de usar para todos, desde usuarios principiantes hasta expertos.
+- **UX Researcher**. Investiga y comprende el modo en que las experiencias de los usuarios se hacen intuitivas, accesibles y mágicas.
+
+En la lista no incluyo a los UX Engineer ni al Content Strategist/UX Writer, porque no están relacionados, directamente, con los procesos de producción para web en los que participan, habitualmente, los diseñadores.
+
+Eso es lo que dice Google ¿Pero qué es lo habitual en el mercado?
+
+![](https://benmelbourne.files.wordpress.com/2011/11/ux-vs-ui-dev-skills-expanded.png)
+
+Este diagrama permite diferenciar a los roles según su centro, sean las persona o las tecnologías.
+En la izquierda del diagrama tenemos a quienes aportan a los procesos de producción cerca de las personas. Mientras que a la derecha tenemos a quienes aportan desde "la matrix".
+
+Ahora bien, este diagrama presenta algunos nombres que no son los más comunes en el mercado nacional. Los ajustes al "chileno" para los rolres que cumplen los diseñadores en procesos de producción web, serían los siguientes:
+
+- User Experience Designer → El UX
+- Graphic Designer → El UI
+- UI Developer → El Front
+
+Veamos, brévemente, qué implica cada rol:
+
+**UX (Designer)**. En este rol, el diseñador debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información.
+
+![](http://www.uxpamagazine.org/wp-content/uploads/2013/03/13-1-khoury3.jpg)
+
+Lápiz, papel y habilidades blandas son claves en UX.
+
+**UI (Designer)**. En este rol, el diseñador aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Ellos se encargan de darle una forma bien definida a lo que determina el UX.
+
+![](https://design4users.com/wp-content/uploads/2016/01/Tubik-Studio-UI-design-Saily-app.jpg)
+
+La perfección a nivel de pixeles es clave en UI.
+
+**Front-End (Developer)**. En este rol encontramos al diseñador que sabe, y le gusta, escribir en código, sin ser programador. Ellos se encargan de implementar lo que determine el UI.
+
+![](https://cdn-images-1.medium.com/max/1920/1*RNkyx-Zq7w61eR74nMYgnA.jpeg)
+
+HTML, CSS, JavaScript y cafeína son claves en FrontEnd.
+
+En los proyectos más complejos, el Front-End (Developer) trabaja apoyándose en el Back-End (Developer), este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un Front-End Gepetto deja a Pinocho listo para que un Back-End Hada Madrina le de vida.
+
+Difícilmente se puede encontrar a un diseñador en Back-End. Si eso ocurriera, seguro se denominaría Fullstack (Developer), toda vez que le son familiares las facetas del Front-End y del Back-End, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
+
+Para cerrar, si hacemos una búsqueda en LinkedIn respecto de estos roles, obtenemos lo siguiente:
+
+- Buscando UX Designer, pueden obtener aproximadamente 120.000 resultados a nivel mundial, con 284 en Chile
+- Buscando UI Designer, pueden obtener aproximadamente 110.000 resultados a nivel mundial, con 227 en Chile.
+- Buscando Front End Developer, pueden obtener aproximadamente 115.000 resultados a nivel mundial, con 292 en Chile.
+- Buscando Full Stack Developer, pueden obtener aproximadamente 75.000 resultados, con 276 resultados en Chile.
+
+Un dato “curioso”: La mayoría de los resultados en Chile están vinculados en un primer o segundo grado. Es un círculo relativamente pequeño, donde la mayoría se conoce, en una rotación entre trabajos con contratos cortos, siendo asesores o siendo capturados por empresas (competiendo entre ellas por obtener un recurso escaso, con alta demanda).
