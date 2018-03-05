@@ -21,6 +21,6 @@ document.getElementById("cifra").innerHTML = ossandon;
 
 El ejemplo puede resultar un poco más complejo, pero vamos a examinarlo con un documento html, en donde he incluido algo de CSS y JavaScript. 
 
-Para evitar la angustia de lo que significaría pensar en aprender JavaScript, les comento que es común que existen muchas alternativas para reducir el trabajo con JavaScript a la medida de lo justo y necesario. Así, por ejemplo, se pueden usar librerías (bibliotecas) de JavaScript. Una de las más usadas por los diseñadores es [jQuery](http://jquery.com/), con ella podrán disponer de sliders, acordeones, tabs y otros elementos de interacción que ya vienen preparados (como una sopa para uno, una pasta 3 minutos, un Maruchan, etc.)
+Para evitar la angustia que implicaría pensar en que es necesario aprender JavaScript, les comento que hay alternativas para reducir la exigencia a lo justo y necesario. Pueden encontrar [librerías (bibliotecas), frameworks y plugins de JavaScript](https://www.javascripting.com/) que ya cubren las más diversas necesidades de interacción. 
 
-Pueden encontrar tutorial básico de [jQuery](http://jquery.com/) en http://web.tursos.com/tutorial-jquery-rapido-facil-lo-basico/
+Conviene mencionar que una de las librerías (bibliotecas) más usadas en Front-End es [jQuery](http://jquery.com/), con ella se puede disponer de sliders, acordeones, tabs y otros elementos de interacción "pre-programados". Y pueden encontrar tutorial básico de jQuery en http://web.tursos.com/tutorial-jquery-rapido-facil-lo-basico/
