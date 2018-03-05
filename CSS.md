@@ -2,6 +2,18 @@
 
 <pre><code>selector{propiedad:valor;}</code></pre>
 
+Con CSS puedo definir que el elemento `<h1>hola mundo</h1>` se presente con [Helvetica](https://www.w3schools.com/cssref/css_websafe_fonts.asp), [cuerpo de 2 **em**](https://es.wikipedia.org/wiki/Em_(tipograf%C3%ADa)), y en [rojo](https://en.wikipedia.org/wiki/Web_colors):
+```
+h1{
+font-family: Helvetica, sans-serif; 
+font-size: 2em;
+color: rgb(255,0,0);
+}
+```
+En este caso, el selector es `h1` y la declaración es todo lo contenido entre paréntesis de llave `{…}`
+
+Como pueden ver, la declaración contiene dentro suyo otros pares (**propiedad** y **valor**), separados unos de otros mediante punto y coma `;`.
+
 <p>Para cumplir con su función, el CSS necesita conectarse con el HTML, y hacerlo:</p>
 <ul>
 <li>a nivel de cada regla; y</li>
