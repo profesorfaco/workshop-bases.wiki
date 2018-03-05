@@ -14,7 +14,7 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 
 ¿Cómo es que esta regla, que tiene selector `h1`, le dice a un elemento HTML `<h1>…</h1>`que debe mostrarse de tal manera? 
 
-<p>La respuesta es obvia, "porque h1 <-> h1". Así mismo, por ejemplo, si en el HTML queremos afectar a <code>&lt;body&gt;todo lo visible dentro de la ventana&lt;body&gt;</code>, en CSS escribimos:</p>
+<p>La respuesta es obvia, "porque h1 es h1". Así mismo, por ejemplo, si en el HTML queremos afectar a <code>&lt;body&gt;todo lo visible dentro de la ventana&lt;body&gt;</code>, en CSS escribimos:</p>
 
 <pre><code><span>body</span>{
   font-family:Helvetica, Arial, sans-serif;
