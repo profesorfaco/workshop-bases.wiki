@@ -42,6 +42,8 @@
 <img src="https://www.slavorum.org/wp-content/uploads/2014/09/7011__2.jpg">
 </figure>
 
+- - - - - 
+
 Para más información, se recomienda consultar:
 
 - [Introducción a HTML](https://developer.mozilla.org/es/docs/Learn/HTML/Introduccion_a_HTML)
