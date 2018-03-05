@@ -12,37 +12,37 @@ color: rgb(255,0,0);
 ```
 En este caso, el selector es `h1` y la declaración es todo lo contenido entre paréntesis de llave `{…}`. Como pueden ver, la declaración contiene dentro suyo otros pares (**propiedad** y **valor**), separados unos de otros mediante punto y coma `;`.
 
-¿Cómo es que este selector `h1`, le dice a un elemento `<h1>…</h1>`que debe mostrarse de tal manera? 
+¿Cómo es que esta regla, que tiene selector `h1`, le dice a un elemento HTML `<h1>…</h1>`que debe mostrarse de tal manera? 
 
-<p>La respuesta obvia es "porque h1 <-> h1", y esa respuesta es correcta. Una regla CSS puede apuntar a un elemento HTML mediante su selector. Si en el HTML queremos afectar a <code>&lt;body&gt;todo lo visible dentro de la ventana&lt;body&gt;</code>, en CSS escribimos:</p>
+<p>La respuesta es obvia, "porque h1 <-> h1". Así mismo, por ejemplo, si en el HTML queremos afectar a <code>&lt;body&gt;todo lo visible dentro de la ventana&lt;body&gt;</code>, en CSS escribimos:</p>
 
 <pre><code><span>body</span>{
   font-family:Helvetica, Arial, sans-serif;
 }
 </code></pre>
 
-<p>Pero una regla CSS también puede apuntar a una parte de un elemento HTML (pseudoelemento). Si en el HTML queremos afectar a la primera línea de un <code>&lt;p&gt;párrafo&lt;p&gt;</code>, en CSS escribimos:</p>
+<p>Pero una regla CSS también puede apuntar a una parte de un elemento HTML (pseudoelemento). Por ejemplo, si en el HTML queremos afectar a la primera línea de un <code>&lt;p&gt;párrafo&lt;p&gt;</code>, en CSS escribimos:</p>
 
 <pre><code>p<span>::first-line</span>{
   text-transform: uppercase;
 }
 </code></pre>
 
-<p>Incluso puede apuntar a un estado espacial del elemento (pseudoclase). Si en el HTML queremos afectar a un <code>&lt;a&gt;vínculo&lt;a&gt;</code> mientras el mouse se posa encima, en CSS escribimos:</p>
+<p>Incluso podemos apuntar a un estado especial del elemento (pseudoclase). Por ejemplo, si en el HTML queremos afectar a un <code>&lt;a&gt;vínculo&lt;a&gt;</code> mientras el mouse se posa encima, en CSS escribimos:</p>
 
 <pre><code>a<span>:hover</span>{
   text-decoration: underline;
 }
 </code></pre>
 
-<p>Y sigamos agregando posibilidades: Una regla CSS puede apuntar a cualquier elemento que tenga una clase (class) determinada. Así podemos afectar a un <code>&lt;p <span>class=&quot;alumna&quot;</span>&gt;párrafo&lt;/p&gt;</code>, una <code>&lt;div <span>class=&quot;alumna&quot;</span>&gt;división&lt;/div&gt;</code> o cualquier otro elemento:</p>
+<p>¡Y podemos seguir agregando posibilidades! Una regla CSS puede apuntar a cualquier elemento que tenga una clase (class) determinada. Así podemos afectar a un <code>&lt;p <span>class=&quot;alumna&quot;</span>&gt;párrafo&lt;/p&gt;</code>, una <code>&lt;div <span>class=&quot;alumna&quot;</span>&gt;división&lt;/div&gt;</code> o cualquier otro elemento:</p>
 
 <pre><code><span>.</span>alumna{
   border:5px solid rgba(255,255,255,1);
 }
 </code></pre>
 
-<p>Tamnbién puede apuntar a cualquier elemento que tenga una identidad (id) determinada. La diferencia con el caso anterior, es que se recomienda entregarle a un único elemento una identidad:</p>
+<p>También podemos apuntar a cualquier elemento que tenga una identidad (id) determinada. La diferencia con el caso anterior, es que se recomienda entregarle a un único elemento una identidad:</p>
 
 <pre><code><span>#</span>mariana{
   color:rgba(255,200,200,1);
