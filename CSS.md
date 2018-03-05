@@ -51,15 +51,11 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 }
 </code></pre>
 
-- - - - -
+<p><strong>Ahora bien, para que cada regla CSS afecte al elemento HTML correspondiente, nos falta mencionar algo más: Cómo conectar a un conjunto de reglas CSS con un determinado conjunto de elementos HTML (sea parte de una o varias páginas HTML).</strong></p>
 
-<p><strong>Veamos ahora la conexión a nivel de conjunto de reglas CSS.</strong></p>
+La respuesta es doble, porque hay dos* posibilidades: 
 
-<p>Bien puedes agregar un poco entre las líneas de código en el cuerpo (body) del HTML, usando atributos y variables:</p>
-
-<pre><code>&lt;p <span>style=&quot;color:red;&quot;</span>&gt;esto es un párrafo&lt;/p&gt;</code></pre>
-
-<p>Mejor sería hacerlo una vez para todo el documento dentro de la cabeza (head) del documento HTML:</p>
+<p>1. Incluyéndolas en la cabeza (head) del documento HTML:</p>
 
 <pre><code>&lt;style&gt;
 body{
@@ -76,9 +72,14 @@ body{
 &lt;/style&gt;
 </code></pre>
 
-<p>Pero lo más efectivo sería trabajar en un documento CSS independiente, que se vincule con uno o varios documentos HTML</p>
+<p>2. Vinculando documento CSS independiente:</p>
 
 <pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot; type=&quot;text/css&quot;&gt;</code></pre>
+ 
+* Podría reclamarse que estoy olvidando una posibilidad, que es la menos eficiente de todas. La posibilidad en la que puedo meter lenguaje CSS como variable de un atributo en elementos HTML. Para quien reclame, eso se hace así:
+
+<pre><code>&lt;p <span>style=&quot;color:red;&quot;</span>&gt;esto es un párrafo&lt;/p&gt;</code></pre>
+
 
 <figure>
 <img src="http://mujeresymas.cl/wp-content/uploads/2015/07/Qu%C3%A9-me-pongo-800x500_c.png">
