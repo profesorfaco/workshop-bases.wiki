@@ -1,5 +1,3 @@
-<h4>CSS</h4>
-
 <p>CSS es Hojas de Estilo en Cascada (Cascading Style Sheets), un lenguaje utilizado para describir la presentación de documentos HTML. <strong>Su bloque constructivo más básico es la regla CSS</strong>. Cada regla CSS se escribe así:</p>
 
 <pre><code>selector{propiedad:valor;}</code></pre>
