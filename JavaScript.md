@@ -19,7 +19,7 @@ document.getElementById("cifra").innerHTML = ossandon;
 </span>&lt;/script&gt;
 </code></pre>
 
-El ejemplo puede resultar un poco más complejo, pero vamos a examinarlo con un documento html, en donde he incluido algo de CSS y JavaScript. 
+Este ejemplo de JavaScript puede resultar un poco complejo, pero vamos a examinarlo detenidamente, con un documento HTML, en donde también se ha incluido algo de CSS.
 
 Para evitar la angustia que implicaría pensar en que es necesario aprender JavaScript, les comento que hay alternativas para reducir la exigencia a lo justo y necesario. Pueden encontrar [librerías (bibliotecas), frameworks y plugins de JavaScript](https://www.javascripting.com/) que ya cubren las más diversas necesidades de interacción. 
 
