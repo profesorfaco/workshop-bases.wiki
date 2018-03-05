@@ -1,5 +1,4 @@
-# Procesos de produccion
-## Módulo Web
+# Procesos de produccion | Módulo Web
 
 http://profesor.faco.cl | profesor@faco.cl
 
