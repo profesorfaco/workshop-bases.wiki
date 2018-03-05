@@ -21,14 +21,14 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 }
 </code></pre>
 
-<p>Pero una regla CSS también puede apuntar a una parte de un elemento HTML (pseudoelemento). Por ejemplo, si en el HTML queremos afectar a la primera línea de un <code>&lt;p&gt;párrafo&lt;p&gt;</code>, en CSS escribimos:</p>
+<p>Pero una regla CSS también puede apuntar a <a href="https://developer.mozilla.org/es/docs/Web/CSS/Pseudoelementos" target="_blank">una parte de un elemento HTML (pseudoelemento)</a>. Por ejemplo, si en el HTML queremos afectar a la primera línea de un <code>&lt;p&gt;párrafo&lt;p&gt;</code>, en CSS escribimos:</p>
 
 <pre><code>p<span>::first-line</span>{
   text-transform: uppercase;
 }
 </code></pre>
 
-<p>Incluso podemos apuntar a un estado especial del elemento (pseudoclase). Por ejemplo, si en el HTML queremos afectar a un <code>&lt;a&gt;vínculo&lt;a&gt;</code> mientras el mouse se posa encima, en CSS escribimos:</p>
+<p>Incluso podemos apuntar a <a href="https://developer.mozilla.org/es/docs/Web/CSS/Pseudo-classes" target="_blank">un estado especial del elemento (pseudoclase)</a>. Por ejemplo, si en el HTML queremos afectar a un <code>&lt;a&gt;vínculo&lt;a&gt;</code> mientras el mouse se posa encima, en CSS escribimos:</p>
 
 <pre><code>a<span>:hover</span>{
   text-decoration: underline;
