@@ -4,17 +4,11 @@
 
 <button type="button">Un botón SIN JavaScript</button>
 
-<p>Este primer botón, sólo usa HTML:</p>
-
 <pre><code>&lt;button type="button"&gt;
 Un botón SIN JavaScript
 &lt;/button&gt;</code></pre>
 
 <p id="cambio">Pero puedo tener otro botón, que cambiará el contenido de este párrafo de <code>id="cambio"</code>, con un click, gracias a JavaScript:</p>
-
-<button type="button" onclick='document.getElementById("cambio").innerHTML = "¡Hola mundo!"'>Un botón CON JavaScript</button>
-
-<p>En este segundo botón, se agrega, como variable del atributo <code>onclick</code>, algo de JavaScript:</p>
 
 <pre><code>&lt;button type="button" <span>onclick='document.getElementById("cambio").innerHTML = "¡Hola mundo!"'</span>&gt;
 Un botón CON JavaScript
@@ -39,15 +33,4 @@ document.getElementById("cifra").innerHTML = ossandon;
 </span>&lt;/script&gt;
 </code></pre>
 
-<script>
-var a = "Cuatro mil trescientos cuarenta";
-var b = "cuatro mil quinientos millones";
-var c = "cinco dólares";
-var ossandon = a + ' y ' + b + ' coma ' + c;
-document.getElementById("cifra").innerHTML = ossandon;
-</script>
-
-<p>Estos son ejemplos muy sencillos de lo que se puede lograr con este lenguaje de programación. Hacer algo mayor exige dedicarle tiempo, como a la cocina,
-  donde no es lo mismo hacer un huevo revuelto que una pavo relleno. Sin embargo, así como uno se puede comprar un pote de “Maruchan”,
-  en JavaScript uno puede usar bibliotecas (librerías) para saltarse las complicaciones de la programación.
-  Una de las bibliotecas de JavaScript más usadas por los diseñadores es <a href="http://jqueryui.com/demos/">jQuery</a>, con ella se pueden agregar a sus páginas varias interacciones, widgets, efectos y utilidades.</p>
+<p>Estos son ejemplos muy sencillos de lo que se puede lograr con este lenguaje de programación. Hacer algo mayor exige dedicarle tiempo, como a la cocina, donde no es lo mismo hacer un huevo revuelto que una pavo relleno. Sin embargo, así como uno se puede comprar un pote de “Maruchan”, en JavaScript uno puede usar bibliotecas (librerías) para saltarse las complicaciones de la programación. Una de las bibliotecas de JavaScript más usadas por los diseñadores es <a href="http://jqueryui.com/demos/">jQuery</a>, con ella se pueden agregar a sus páginas varias interacciones, widgets, efectos y utilidades.</p>
