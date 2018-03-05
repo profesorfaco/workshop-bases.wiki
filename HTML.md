@@ -24,7 +24,7 @@
 
 <pre><code>&lt;etiqueta atributo=&quot;variable&quot;&gt;<span>contenido</span>&lt;/etiqueta&gt;</code></pre>
 
-<p>Deben notar que atributos y variables se escriben solo en la primera etiqueta, la de apertura, nunca en la de cierre.</p>
+<p>Deben notar que atributos y variables se escriben en la primera etiqueta, la de apertura, nunca en la de cierre.</p>
 
 <p>Mediante atributos y variables pueden cambiar un simple párrafo a uno que tenga las características de una clase &quot;alumna&quot; y la identidad de &quot;mariana&quot;.</p>
 
