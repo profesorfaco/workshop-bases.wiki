@@ -1,4 +1,3 @@
-# Introducción
 ## La prehistoria
 
 En 1989, trabajando por una mejor manera de intercambiar información entre investigadores del CERN, Tim Berners-Lee desarrolló los tres pilares sobre los que se levanta, hasta hoy en día, la Web:
