@@ -1,6 +1,6 @@
 ## La prehistoria
 
-En 1989, trabajando por una mejor manera de intercambiar información entre investigadores del CERN, Tim Berners-Lee desarrolló los tres pilares sobre los que se levanta, hasta hoy en día, la Web:
+En 1989, trabajando por una mejor manera de intercambiar información entre investigadores del [CERN](https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Europea_para_la_Investigaci%C3%B3n_Nuclear), Tim Berners-Lee desarrolló los tres pilares sobre los que se levanta, hasta hoy en día, la Web:
 
 - el HTML, un lenguaje para describir el contenido de la página web, pero no su funcionalidad;
 - el HTTP, un protocolo para regular las relaciones entre cliente y servidor; y
