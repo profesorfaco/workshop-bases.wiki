@@ -40,5 +40,8 @@
 
 <figure>
 <img src="https://www.slavorum.org/wp-content/uploads/2014/09/7011__2.jpg">
-<figcaption>&lt;etiqueta&gt;&lt;etiqueta&gt;&lt;etiqueta&gt;…&lt;/etiqueta&gt;&lt;/etiqueta&gt;&lt;/etiqueta&gt;</figcaption>
+<figcaption><code>&lt;etiqueta&gt;&lt;etiqueta&gt;&lt;etiqueta&gt;…&lt;/etiqueta&gt;&lt;/etiqueta&gt;&lt;/etiqueta&gt;</code></figcaption>
 </figure>
+
+Para más información: 
+
