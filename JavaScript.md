@@ -19,8 +19,4 @@ document.getElementById("cifra").innerHTML = ossandon;
 </span>&lt;/script&gt;
 </code></pre>
 
-Este ejemplo de JavaScript puede resultar un poco complejo, pero vamos a examinarlo detenidamente, con un documento HTML, en donde también se ha incluido algo de CSS.
-
-Para evitar la angustia que implicaría pensar en que es necesario aprender JavaScript, les comento que hay alternativas para reducir la exigencia a lo justo y necesario. Pueden encontrar [librerías (bibliotecas), frameworks y plugins de JavaScript](https://www.javascripting.com/) que ya cubren las más diversas necesidades de interacción. 
-
-Conviene mencionar que una de las librerías (bibliotecas) más usadas en Front-End es [jQuery](http://jquery.com/), con ella se puede disponer de sliders, acordeones, tabs y otros elementos de interacción "pre-programados". Y pueden encontrar tutorial básico de jQuery en http://web.tursos.com/tutorial-jquery-rapido-facil-lo-basico/
+Este ejemplo podría resultar un poco complejo, pero vamos a examinarlo des-pa-ci-to, con un [documento HTML, en donde también se ha incluido algo de CSS](https://profesorfaco.github.io/modulo-web/index.html).
