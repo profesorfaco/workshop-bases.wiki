@@ -4,7 +4,7 @@ http://profesor.faco.cl | profesor@faco.cl
 
 En este Wiki podrán encontrar las siguientes páginas: 
 
-Un [ABC](https://github.com/profesorfaco/modulo-web/wiki/ABC), que es la introducción básica a la temática. 
+Un [ABC](https://github.com/profesorfaco/modulo-web/wiki/ABC), que es la introducción básica al asunto del módulo. 
 
 Además de introducción a [HTML](https://github.com/profesorfaco/modulo-web/wiki/HTML), [CSS](https://github.com/profesorfaco/modulo-web/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/modulo-web/wiki/JavaScript), que son los tres lenguajes que alcanzaremos a revisar. 
 
