@@ -8,4 +8,4 @@ Un [ABC](https://github.com/profesorfaco/modulo-web/wiki/ABC), que es la introdu
 
 Además de introducción a [HTML](https://github.com/profesorfaco/modulo-web/wiki/HTML), [CSS](https://github.com/profesorfaco/modulo-web/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/modulo-web/wiki/JavaScript), que son los tres lenguajes de Front-End que alcanzaremos a revisar. 
 
-Los contenidos de estas páginas, con mínimos ajustes, serán presentados en las clases de Procesos de Producción, correspondientes al 26 de marzo y 4 de abril, de 2018.
+Los contenidos de estas páginas, con mínimos ajustes, serán presentados el 26 de marzo de 2018, en primera clase del módulo web en Procesos de Producción.
