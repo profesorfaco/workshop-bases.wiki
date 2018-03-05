@@ -1,1 +1,1 @@
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Publicado bajo Licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional</a>.
