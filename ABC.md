@@ -90,7 +90,7 @@ Difícilmente se puede encontrar a un diseñador en Back-End. Si eso ocurriera, 
 
 Para cerrar, si hacemos una búsqueda en LinkedIn respecto de estos roles, obtenemos lo siguiente:
 
-- Buscando UX Designer, pueden obtener aproximadamente 140.000 resultados a nivel mundial, con 353 en Chile (eran 284 en septiembre del año pasado).
+- Buscando UX Designer, pueden obtener aproximadamente 140.000 resultados a nivel mundial, con 353 en Chile (este número es de una búsqueda que hice el 5 de marzo, en la primera clase del curso; eran 284 en septiembre del año pasado).
 - Buscando UI Designer, pueden obtener aproximadamente 135.000 resultados a nivel mundial, con 281 en Chile (eran 227…).
 - Buscando Front End Developer, pueden obtener aproximadamente 130.000 resultados a nivel mundial, con 337 en Chile (eran 292…).
 - Buscando Full Stack Developer, pueden obtener aproximadamente 95.000 resultados, con 402 en Chile (eran 276…)
