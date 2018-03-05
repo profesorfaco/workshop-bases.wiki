@@ -44,7 +44,7 @@ Las aplicaciones móviles han modificado la manera en que nos relacionamos con l
 
 ![](http://i.huffpost.com/gen/1758465/images/o-MOM-TEXTING-facebook.jpg)
 
-En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en las carreras en el [área de Diseño de Google](https://careers.google.com/fields-of-work/design/):
+En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos lo que dice el [área de Diseño de Google](https://careers.google.com/fields-of-work/design/):
 
 - **Visual Designer**. Trabaja (Weave) con iconografía, tipografía, color, espacio y textura para ayudar a nuestros usuarios a navegar con éxito por nuestros productos.
 - **Motion Designer**. Utiliza el diseño audiovisual para ayudar a contar la historia de un producto, guiar a nuestros usuarios, mejorar la usabilidad y hacer que las experiencias de nuestros usuarios sean adaptables y divertidas.
@@ -53,7 +53,7 @@ En la actualidad, los procesos de producción para web exigen roles muy distinto
 
 En la lista no incluyo a los UX Engineer ni al Content Strategist/UX Writer, porque no están relacionados, directamente, con los procesos de producción para web en los que participan, habitualmente, los diseñadores.
 
-Eso es lo que establece Google en su espacio de trabajo ideal ¿Pero qué es lo habitual en el mercado?
+Eso es lo que establece Google, [en su espacio de trabajo ideal](https://www.indeed.com/cmp/Google/reviews) ¿Pero qué es lo habitual en el mercado?
 
 ![](https://benmelbourne.files.wordpress.com/2011/11/ux-vs-ui-dev-skills-expanded.png)
 
