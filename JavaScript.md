@@ -4,9 +4,9 @@ Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) 
 
 JavaScript se puede incluir en los elementos HTML, como variable de un atributo. También se puede incluir o vincular entre <code>&lt;script&gt;&lt;/script&gt;</code>.</p>
 
-No vamos a profundizar en programación, pero, para hacerse de algunas nociones de JavaScript, vamos a revisar algunos "trucos" con JavaScript incluidos en un [documento HTML](https://profesorfaco.github.io/modulo-web/index.html), en donde también se ha incluido algo de CSS.
+**No vamos a profundizar en programación, pero, vamos a explorar algunas nociones básicas revisando algunos "trucos" de JavaScript que han sido incluidos en un [documento HTML](https://profesorfaco.github.io/modulo-web/index.html), en donde también se ha incluido algo de CSS.**
 
-Al terminar esta clase, los estudiantes tendrán que poner en línea, mediante GitHub pages, el documento recién referido, con algunas modificaciones.
+Ideal sería que, al terminar esta primera clase, cada estudiante ponga en línea, mediante GitHub pages, el documento recién referido, esto después de haberle hecho algunas modificaciones. Así podemos contar con evidencia de lo aprendido, para ajustar la partida de la segunda clase.
 
 - - - - - - -
 
