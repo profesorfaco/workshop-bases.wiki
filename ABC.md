@@ -26,8 +26,8 @@ En paralelo al desarrollo de funciones, también se proponían modos de mejorar 
 
 Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de hacer páginas web:
 
-- orientadas a la información, con sitios web como sistema de hipertexto; y
-- orientadas a las tareas, con aplicaciones web como interfaz de software.
+- orientadas a la información, con **sitios web** como sistema de hipertexto; y
+- orientadas a las tareas, con **aplicaciones web** como interfaz de software.
 
 ![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
 
@@ -35,16 +35,18 @@ Es poco probable que ustedes hayan perdido tiempo cargando algún sitio web hech
 
 Por sus edades, están más cerca de recordar sus primeras aplicaciones móviles para smartphones y tablets. Aplicaciones que permiten, hasta hoy en día, hacer publicaciones web tan breves como un clic en “me gusta”.
 
-## La actualidad
+Y por sus habilidades, prontamente, si es que la insistencia de Google da resultado, se encontrarán con un tercer modo de hacer web: [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es), pero, por ahora, no hablaremos de ello.
 
-Las aplicaciones móviles han modificado la manera en que nos relacionamos con los sitios y aplicaciones web. Con esto, la producción web debe:
+## Roles actuales en los procesos de producción
+
+Los dispositivos móviles, han modificado la manera en que nos relacionamos con los sitios y aplicaciones web. Con esto, la producción web debe:
 
 - responder o adaptarse a la visualización en dispositivos móviles.
 - responder o adaptarse a la interacción descuidada, pero efectiva.
 
 ![](http://i.huffpost.com/gen/1758465/images/o-MOM-TEXTING-facebook.jpg)
 
-En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos lo que dice el [área de Diseño de Google](https://careers.google.com/fields-of-work/design/):
+En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/fields-of-work/design/):
 
 - **Visual Designer**. Trabaja (Weave) con iconografía, tipografía, color, espacio y textura para ayudar a nuestros usuarios a navegar con éxito por nuestros productos.
 - **Motion Designer**. Utiliza el diseño audiovisual para ayudar a contar la historia de un producto, guiar a nuestros usuarios, mejorar la usabilidad y hacer que las experiencias de nuestros usuarios sean adaptables y divertidas.
@@ -53,7 +55,7 @@ En la actualidad, los procesos de producción para web exigen roles muy distinto
 
 En la lista no incluyo a los UX Engineer ni al Content Strategist/UX Writer, porque no están relacionados, directamente, con los procesos de producción para web en los que participan, habitualmente, los diseñadores.
 
-Eso es lo que establece Google, [en su espacio de trabajo ideal](https://www.indeed.com/cmp/Google/reviews) ¿Pero qué es lo habitual en el mercado?
+Eso es lo que establece Google, [en su espacio de trabajo ideal](https://www.indeed.com/cmp/Google/reviews), pero: ¿Qué es lo habitual en el mercado?
 
 ![](https://benmelbourne.files.wordpress.com/2011/11/ux-vs-ui-dev-skills-expanded.png)
 
