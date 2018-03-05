@@ -55,7 +55,7 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 
 La respuesta es doble, porque hay dos* posibilidades: 
 
-<p>1. Incluyéndolas en la cabeza (head) del documento HTML:</p>
+<p>1. Incluyéndolas entre etiquetas `<style></style>`, dentro de la `<head>cabeza</head>` del documento HTML:</p>
 
 <pre><code>&lt;style&gt;
 body{
@@ -72,16 +72,21 @@ body{
 &lt;/style&gt;
 </code></pre>
 
-<p>2. Vinculando documento CSS independiente:</p>
+<p>2. Vinculando un documento CSS independiente, dentro de la `<head>cabeza</head>` del documento HTML:</p>
 
 <pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot; type=&quot;text/css&quot;&gt;</code></pre>
  
-<p>* Podría reclamarse que estoy olvidando una posibilidad, que es la menos eficiente de todas. La posibilidad en la que puedo meter lenguaje CSS como variable de un atributo en elementos HTML. Para quien reclame, eso se hace así:</p>
+<p>* Podría reclamarse que estoy olvidando una posibilidad, que es la menos eficiente de todas. La posibilidad en la que puedo meter lenguaje CSS como variable de un atributo en elementos HTML. Para quien reclame, eso se hace como sigue, pero no lo recomiendo:</p>
 
 <pre><code>&lt;p <span>style=&quot;color:red;&quot;</span>&gt;esto es un párrafo&lt;/p&gt;</code></pre>
-
 
 <figure>
 <img src="http://mujeresymas.cl/wp-content/uploads/2015/07/Qu%C3%A9-me-pongo-800x500_c.png">
 <figcaption>En analogía, CSS es una hoja de instrucciones que se pega en la puerta del closet del HTML, hoja que le indica qué debe ponerse.</figcaption>
 </figure>
+
+Más información:
+
+- [Guía Breve de CSS](https://www.w3c.es/Divulgacion/GuiasBreves/HojasEstilo)
+- [Guía de desarrollo en CSS](https://developer.mozilla.org/es/docs/Web/Guide/CSS)
+- [CSS3 Quick Referencia Guide](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/d7fb67af-5180-463d-b58a-bfd4a220d5d0/css3-cheat-sheet.pdf)
