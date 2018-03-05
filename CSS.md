@@ -82,10 +82,12 @@ body{
 
 <figure>
 <img src="http://mujeresymas.cl/wp-content/uploads/2015/07/Qu%C3%A9-me-pongo-800x500_c.png">
-<figcaption>En analogía, CSS es una hoja de instrucciones que se pega en la puerta del closet del HTML, hoja que le indica qué debe ponerse.</figcaption>
+<figcaption>En analogía y síntesis, CSS es una hoja de instrucciones que se pega en la puerta del closet del HTML, hoja que le indica qué debe ponerse.</figcaption>
 </figure>
 
-Más información:
+- - - - - 
+
+Para más información, se recomienda consultar:
 
 - [Guía Breve de CSS](https://www.w3c.es/Divulgacion/GuiasBreves/HojasEstilo)
 - [Guía de desarrollo en CSS](https://developer.mozilla.org/es/docs/Web/Guide/CSS)
