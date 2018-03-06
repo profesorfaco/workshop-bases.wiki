@@ -12,10 +12,12 @@ Al terminar esta primera clase, cada estudiante pondrá en línea, mediante GitH
 
 Para más información, se recomienda consultar:
 
-[JavaScript.com](https://www.javascript.com/learn/javascript/strings)
-
 [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 
 [JavaScript for Beginner](http://xahlee.info/js/js_basics_index.html)
 
 [JavaScript Tutorial](https://www.w3schools.com/js/)
+
+[JavaScript.com](https://www.javascript.com/learn/javascript/strings)
+
+[Referencia de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia)
