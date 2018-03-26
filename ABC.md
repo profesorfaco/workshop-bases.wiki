@@ -80,7 +80,8 @@ Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un O
 
 ![](https://design4users.com/wp-content/uploads/2016/01/Tubik-Studio-UI-design-Saily-app.jpg)
 
-La perfección a nivel de pixeles es clave en UI.
+La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores gráfico del nivel de Francisco Gálvez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates".
+
 
 **El Front-End (Developer)**. En este rol encontramos al diseñador que sabe, y le gusta, escribir en código, sin ser programador. Ellos se encargan de implementar lo que determine el UI.
 
