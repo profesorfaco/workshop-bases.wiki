@@ -1,5 +1,3 @@
-## La prehistoria
-
 En 1989, trabajando por una mejor manera de intercambiar información entre investigadores del [CERN](https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Europea_para_la_Investigaci%C3%B3n_Nuclear), [Tim Berners-Lee](https://www.ted.com/talks/tim_berners_lee_on_the_next_web) desarrolló los tres pilares sobre los que se levanta, hasta hoy en día, la Web:
 
 - el [HTML](https://es.wikipedia.org/wiki/HTML), un lenguaje para describir el contenido de la página web, pero no su funcionalidad;
@@ -10,9 +8,7 @@ En marzo de 2018 la Web cumple 29 años, pero la ambición por llegar a todo lo 
 
 ![WorldWideWeb era, en 1990, la única manera de ver y editar la Web.](https://www.w3.org/History/1994/WWW/Journals/CACM/screensnap2_24c.gif)
 
-## La historia
-
-En 1992, aprovechando el millón de computadoras ya conectadas a Internet, Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial.
+**En 1992, aprovechando el millón de computadoras ya conectadas a Internet, Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**.
 
 Luego, en 1994 se realizó la primera conferencia internacional de la WWW. En 1995 la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet.
 
