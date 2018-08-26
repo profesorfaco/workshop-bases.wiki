@@ -4,8 +4,8 @@ http://profesor.faco.cl | profesor@faco.cl
 
 En este Wiki podrán encontrar las siguientes páginas: 
 
-Un [ABC](https://github.com/profesorfaco/modulo-web/wiki/ABC), que es la introducción básica al asunto del módulo. 
+Algo de [PreHistoria](https://github.com/profesorfaco/modulo-web/wiki/PreHistoria) de la Web.
 
-Además de introducción a [HTML](https://github.com/profesorfaco/modulo-web/wiki/HTML), [CSS](https://github.com/profesorfaco/modulo-web/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/modulo-web/wiki/JavaScript), que son los tres lenguajes de Front-End que alcanzaremos a revisar. 
+Apuntes sobre los principales [roles](https://github.com/profesorfaco/modulo-web/wiki/Roles) en los procesos de producción Web.
 
-Los contenidos de estas páginas, con mínimos ajustes, serán presentados el 26 de marzo de 2018, en primera clase del módulo web en Procesos de Producción.
+Además de introducción a [HTML](https://github.com/profesorfaco/modulo-web/wiki/HTML), [CSS](https://github.com/profesorfaco/modulo-web/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/modulo-web/wiki/JavaScript), que son los tres lenguajes de Front-End que alcanzaremos a revisar.
