@@ -1,5 +1,3 @@
-## Roles actuales en los procesos de producción
-
 Los dispositivos móviles, han modificado la manera en que nos relacionamos con los sitios y aplicaciones web. Con esto, la producción web debe:
 
 - responder o adaptarse a la visualización en dispositivos móviles.
