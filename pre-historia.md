@@ -36,4 +36,3 @@ Es poco probable que ustedes hayan perdido tiempo cargando algún sitio web hech
 Por sus edades, están más cerca de recordar sus primeras aplicaciones móviles para smartphones y tablets. Aplicaciones que permiten, hasta hoy en día, hacer publicaciones web tan breves como un clic en “me gusta”.
 
 Prontamente, si es que la insistencia de Google da resultado, se encontrarán con un tercer modo de hacer web: [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es), pero, por ahora, no hablaremos de ello.
-
