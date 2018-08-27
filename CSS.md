@@ -55,7 +55,7 @@ En este caso, el selector es `h1` y la declaración es todo lo contenido entre p
 
 La respuesta es doble, porque hay dos* posibilidades: 
 
-<p>1. Incluyéndolas entre etiquetas <pre><code><style></style></pre></code>, dentro de la <pre><code>&lt;head&gt;cabeza&lt;/head&gt;</code></pre> del documento HTML:</p>
+<p>1. Incluyéndolas en la cabeza del documento HTML:</p>
 
 <pre><code>&lt;style&gt;
 body{
@@ -72,7 +72,7 @@ body{
 &lt;/style&gt;
 </code></pre>
 
-<p>2. Vinculando un documento CSS independiente, dentro de la `<head>cabeza</head>` del documento HTML:</p>
+<p>2. Vinculando un documento CSS independiente, dentro de la cabeza del documento HTML:</p>
 
 <pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot; type=&quot;text/css&quot;&gt;</code></pre>
  
