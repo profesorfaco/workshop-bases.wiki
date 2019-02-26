@@ -1,11 +1,19 @@
-# Procesos de produccion | Módulo Web
+# Bases FrontEnd
 
 http://profesor.faco.cl | profesor@faco.cl
 
 En este Wiki podrán encontrar las siguientes páginas: 
 
-Algo de [PreHistoria](https://github.com/profesorfaco/modulo-web/wiki/PreHistoria) de la Web.
+Algo de [PreHistoria](https://github.com/profesorfaco/bases/wiki/PreHistoria) de la Web.
 
-Apuntes sobre los principales [roles](https://github.com/profesorfaco/modulo-web/wiki/Roles) en los procesos de producción Web.
+Apuntes sobre los principales [roles](https://github.com/profesorfaco/bases/wiki/Roles) en los procesos de producción Web.
 
-Además de introducción a [HTML](https://github.com/profesorfaco/modulo-web/wiki/HTML), [CSS](https://github.com/profesorfaco/modulo-web/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/modulo-web/wiki/JavaScript), que son los tres lenguajes de Front-End que alcanzaremos a revisar.
+Además de introducción a: 
+
+- [HTML](https://github.com/profesorfaco/bases/wiki/HTML), 
+
+- [CSS](https://github.com/profesorfaco/bases/wiki/CSS), 
+
+- [JavaScript](https://github.com/profesorfaco/bases/wiki/JavaScript), y
+
+- [jQuery](https://github.com/profesorfaco/bases/wiki/jQuery)
