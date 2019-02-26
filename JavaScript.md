@@ -10,7 +10,7 @@ Al terminar esta primera clase, cada estudiante pondrá en línea, mediante GitH
 
 - - - - - - -
 
-Para más información, se recomienda consultar:
+#### Para más información, se recomienda consultar:
 
 - [Fundamentos de JavaScript](https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 
