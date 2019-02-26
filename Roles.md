@@ -64,7 +64,7 @@ Difícilmente se puede encontrar a un diseñador en BackEnd. Si eso ocurriera, l
 
 - - - - - - - - 
 
-Para tener un dato duro respecto de lo recién presentado, podemos aprovechar el buscador de LinkedIn:
+Para tener un dato duro respecto de lo recién presentado, podemos aprovechar el buscador de [LinkedIn](https://www.linkedin.com):
 
 **Buscando UX Designer**, se pueden obtener casi 170.000 coincidencias a nivel mundial, con 496 en Chile. Estos números corresponden a marzo de 2019. La cantidad de resultados para *UX Designers* locales ha evolucionado de la siguiente manera: 
 
