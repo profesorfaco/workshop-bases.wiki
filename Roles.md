@@ -7,18 +7,23 @@ Los dispositivos móviles, han modificado la manera en que nos relacionamos con 
 
 En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
-- **Visual Designer**. Trabaja (Weave) con iconografía, tipografía, color, espacio y textura para ayudar a nuestros usuarios a navegar con éxito por nuestros productos.
-- **Motion Designer**. Utiliza el diseño audiovisual para ayudar a contar la historia de un producto, guiar a nuestros usuarios, mejorar la usabilidad y hacer que las experiencias de nuestros usuarios sean adaptables y divertidas.
-- **Interaction Designer**. Transforma las tareas complejas en diseños intuitivos, accesibles y fáciles de usar para todos, desde usuarios principiantes hasta expertos.
-- **UX Researcher**. Investiga y comprende el modo en que las experiencias de los usuarios se hacen intuitivas, accesibles y mágicas.
+- **UX Engineer**. Synthesize design and development, bringing Google's most innovative product concepts to life through UX design and front-end engineering.
 
-En la lista no incluyo a los UX Engineer ni al Content Strategist/UX Writer, porque no están relacionados, directamente, con los procesos de producción para web en los que participan, habitualmente, los diseñadores.
+- **Visual Designer**. Weave iconography, typography, color, space, and texture together to help our users successfully navigate our products.
 
-Eso es lo que establece Google, [en su espacio de trabajo ideal](https://www.indeed.com/cmp/Google/reviews), pero: ¿Qué es lo habitual en el mercado?
+- **Motion Designer**. Use motion design to help tell a product’s story, guide our users, improve usability, and make our users’ experiences responsive and fun.
+
+- **Interaction Designer**. Transform complex tasks into intuitive, accessible, and easy-to-use designs for everyone, from first-time users to experts.
+
+- **UX Researcher**. Research and create understanding of what makes user experiences intuitive, accessible, and magical.
+
+- **Content Strategist/UX Writer**. Craft natural, inspiring language to create engaging user experiences on the web, on mobile devices, and beyond.
+
+Esos son los términos en Google. Otros términos utilizados son los siguientes:
 
 ![](https://benmelbourne.files.wordpress.com/2011/11/ux-vs-ui-dev-skills-expanded.png)
 
-Este diagrama permite diferenciar a los roles según su centro, sean las persona o las tecnologías. En la izquierda del diagrama tenemos a quienes aportan a los procesos de producción cerca de las personas. Mientras que a la derecha tenemos a quienes aportan desde "la matrix".
+Este diagrama permite diferenciar a los roles según tiendan a estar más pendientes de las persona o las tecnologías. En la izquierda del diagrama tenemos a quienes aportan a los procesos de producción cerca de las personas. Mientras que a la derecha tenemos a quienes aportan desde "la matrix".
 
 Ahora bien, este diagrama presenta algunos nombres que no son los más comunes en el mercado nacional. Los ajustes al "chileno" para los roles que cumplen los diseñadores en procesos de producción web, serían los siguientes:
 
@@ -26,7 +31,7 @@ Ahora bien, este diagrama presenta algunos nombres que no son los más comunes e
 - Graphic Designer → El UI
 - UI Developer → El Front
 
-Veamos, brévemente, qué implica cada rol:
+Veamos, brevemente, qué implica cada rol:
 
 **El UX (Designer)**. En este rol, el diseñador debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información.
 
