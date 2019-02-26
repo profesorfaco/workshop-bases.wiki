@@ -87,7 +87,7 @@ body{
 
 - - - - - 
 
-####Para más información, se recomienda consultar:
+#### Para más información, se recomienda consultar:
 
 - [Guía Breve de CSS](https://www.w3c.es/Divulgacion/GuiasBreves/HojasEstilo)
 
