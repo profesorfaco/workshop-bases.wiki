@@ -26,7 +26,7 @@ Podemos juntar los términos ya presentados, para acercarnos a los nombres y res
 |:-------------|:---------|:------|
 | User Experience Designer | UX Researcher, Content Strategist/UX Writer, Interaction Designer | Diseñador(a) UX |
 | Graphic Designer | Visual Designer, Motion Designer | Diseñador(a) UI |
-| UI Developer, Application Developer | UX Engineer | FrontEnd |
+| UI Developer, Application Developer | UX Engineer | Desarrollador(a) FrontEnd |
 
 - - - - - - - - 
 
