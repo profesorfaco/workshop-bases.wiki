@@ -18,6 +18,4 @@ Para más información, se recomienda consultar:
 
 [JavaScript Tutorial](https://www.w3schools.com/js/)
 
-[JavaScript.com](https://www.javascript.com/learn/javascript/strings)
-
 [Referencia de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia)
