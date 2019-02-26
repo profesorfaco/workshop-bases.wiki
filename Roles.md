@@ -5,7 +5,7 @@ Los dispositivos móviles, han modificado la manera en que nos relacionamos con 
 
 ![](http://i.huffpost.com/gen/1758465/images/o-MOM-TEXTING-facebook.jpg)
 
-En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/teams/design/):
+En la actualidad, los procesos de producción involucran a personajes distintos del "webmaster" y el "programador". Para caracterizar a los personajes más actuales, podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
 - **UX Engineer**. Synthesize design and development, bringing Google's most innovative product concepts to life through UX design and front-end engineering.
 
@@ -19,41 +19,53 @@ En la actualidad, los procesos de producción para web exigen roles muy distinto
 
 - **Content Strategist/UX Writer**. Craft natural, inspiring language to create engaging user experiences on the web, on mobile devices, and beyond.
 
-Esos son los términos en Google. Otros términos utilizados son los siguientes:
+Esos son los términos en Google. Para avanzar sobre otros términos utilizados podemos aprovechar el siguiente diagrama:
 
 ![](https://benmelbourne.files.wordpress.com/2011/11/ux-vs-ui-dev-skills-expanded.png)
 
-Este diagrama permite diferenciar a los roles según tiendan a estar más pendientes de las persona o las tecnologías. En la izquierda del diagrama tenemos a quienes aportan a los procesos de producción cerca de las personas. Mientras que a la derecha tenemos a quienes aportan desde "la matrix".
+Hacia la izquierda del diagrama tenemos a quienes aportan a los procesos de producción cerca de las personas. Hacia la derecha del mismo tenemos a quienes aportan desde "la matrix".
 
-Ahora bien, este diagrama presenta algunos nombres que no son los más comunes en el mercado nacional. Los ajustes al "chileno" para los roles que cumplen los diseñadores en procesos de producción web, serían los siguientes:
+Podemos juntar los términos ya presentados, para acercarnos a los roles en la industria nacional:
 
-- User Experience Designer → El UX
-- Graphic Designer → El UI
-- UI Developer → El Front
+| Diagrama     | Google   | Local (anteponer el o la |
+|:-------------|:---------|:------|
+| User Experience Designer | UX Researcher, Content Strategist/UX Writer | UX
+| Graphic Designer | Visual Designer, Motion Designer, Interaction Designer | UI
+| UI Developer, Application Developer | UX Engineer | FrontEnd
 
-Veamos, brevemente, qué implica cada rol:
+- - - - - - - - 
 
-**El UX (Designer)**. En este rol, el diseñador debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información.
+#### UX
 
-![](http://www.uxpamagazine.org/wp-content/uploads/2013/03/13-1-khoury3.jpg)
+![](https://cdn-images-1.medium.com/max/2000/1*t2wNNZPYpUiZM2cTj9IHsA.jpeg)
+
+En este rol, el diseñador debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información. Por lo general, el resultado de trabajo se le entrega al UI.
 
 Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un OPR de UX, se llama [Usabilidad y Nuevos Medios](http://catalogo.uc.cl/index.php?tmpl=component&option=com_catalogo&view=programa&sigla=dno046), su sigla es DNO046. 
 
-**El UI (Designer)**. En este rol, el diseñador aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Ellos se encargan de darle una forma bien definida a lo que determina el UX.
+- - - - - - - - 
 
-![](https://design4users.com/wp-content/uploads/2016/01/Tubik-Studio-UI-design-Saily-app.jpg)
+#### UI
+
+![](https://cdn-images-1.medium.com/max/1600/0*wIIZS4_gHb70uS8H.png)
+
+En este rol, el diseñador aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Ellos se encargan de darle una forma bien definida a lo que determina el UX. Luego, esta forma se la entrega al FrontEnd. 
 
 La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores gráfico del nivel de Francisco Gálvez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates".
 
-**El Front-End (Developer)**. En este rol encontramos al diseñador que sabe, y le gusta, escribir en código, sin ser programador. Ellos se encargan de implementar lo que determine el UI.
+- - - - - - - - 
+
+#### Front(End)
 
 ![](https://cdn-images-1.medium.com/max/1920/1*RNkyx-Zq7w61eR74nMYgnA.jpeg)
 
+En este rol encontramos al diseñador que sabe, y le gusta, escribir en código, sin ser programador. Ellos se encargan de implementar lo que determine el UI.
+
 HTML, CSS, JavaScript y cafeína son claves en FrontEnd. Diseño UC cuenta con un OPR de FrontEnd, se llama Diseño y Nuevos Medios, su sigla es DNO037.
 
-**Corresponde agregar que en los proyectos más complejos, el Front-End (Developer) trabaja apoyándose en el Back-End (Developer), este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un Front-End Gepetto deja a Pinocho listo para que un Back-End Hada Madrina le dé vida**.
+**Corresponde agregar que, en los proyectos más complejos, FrontEnd se complementa con BackEnd, este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un FrontEnd Gepetto deja a Pinocho listo para que un BackEnd Hada Madrina le dé vida**.
 
-Difícilmente se puede encontrar a un diseñador en Back-End. Si eso ocurriera, le convendría denominarse Fullstack (Developer), toda vez que le son familiares las facetas del Front-End y del Back-End, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
+Difícilmente se puede encontrar a un diseñador en BackEnd. Si eso ocurriera, le convendría denominarse Fullstack, toda vez que le son familiares las facetas del FrontEnd y del BackEnd, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
 
 Para cerrar, si hacemos una búsqueda en LinkedIn respecto de estos roles, obtenemos lo siguiente:
 
