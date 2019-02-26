@@ -27,7 +27,7 @@ Hacia la izquierda del diagrama tenemos a quienes aportan a los procesos de prod
 
 Podemos juntar los términos ya presentados, para acercarnos a los roles en la industria nacional:
 
-| Diagrama     | Google   | Local (anteponer el o la |
+| Diagrama     | Google   | Local |
 |:-------------|:---------|:------|
 | User Experience Designer | UX Researcher, Content Strategist/UX Writer | UX
 | Graphic Designer | Visual Designer, Motion Designer, Interaction Designer | UI
