@@ -39,7 +39,7 @@ Podemos juntar los términos ya presentados, para acercarnos a los roles en la i
 
 ![](https://cdn-images-1.medium.com/max/2000/1*t2wNNZPYpUiZM2cTj9IHsA.jpeg)
 
-En este rol, el diseñador debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información. Por lo general, el resultado de trabajo se le entrega al UI.
+En este rol, quien diseña debe centrarse en los usuarios al momento de escuchar, crear y validar. Su trabajo comienza en el reconocimiento de contextos y tareas, para la definición de flujos de interacción y arquitectura de información. Por lo general, el resultado de trabajo se le entrega al UI.
 
 Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un OPR de UX, se llama [Usabilidad y Nuevos Medios](http://catalogo.uc.cl/index.php?tmpl=component&option=com_catalogo&view=programa&sigla=dno046), su sigla es DNO046. 
 
@@ -49,9 +49,9 @@ Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un O
 
 ![](https://cdn-images-1.medium.com/max/1600/0*wIIZS4_gHb70uS8H.png)
 
-En este rol, el diseñador aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Ellos se encargan de darle una forma bien definida a lo que determina el UX. Luego, esta forma se la entrega al FrontEnd. 
+En este rol, quien diseña aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Con esto se encarga de darle una forma bien definida a lo que recibe del UX. Luego, esta forma se la entrega al FrontEnd. 
 
-La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores gráfico del nivel de Francisco Gálvez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates".
+La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores de diseño gráfico y comunicación visual del nivel de Francisco Gálvez, Rodrigo Ramírez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates", y (3) otras tantas que dependen de [tendencias de diseño, creatividad e innovación en web](https://www.awwwards.com/).  
 
 - - - - - - - - 
 
