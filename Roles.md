@@ -5,7 +5,7 @@ Los dispositivos móviles, han modificado la manera en que nos relacionamos con 
 
 ![](http://i.huffpost.com/gen/1758465/images/o-MOM-TEXTING-facebook.jpg)
 
-En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/fields-of-work/design/):
+En la actualidad, los procesos de producción para web exigen roles muy distintos del "webmaster", o de un "programador". Para caracterizar los nuevos roles podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
 - **Visual Designer**. Trabaja (Weave) con iconografía, tipografía, color, espacio y textura para ayudar a nuestros usuarios a navegar con éxito por nuestros productos.
 - **Motion Designer**. Utiliza el diseño audiovisual para ayudar a contar la historia de un producto, guiar a nuestros usuarios, mejorar la usabilidad y hacer que las experiencias de nuestros usuarios sean adaptables y divertidas.
