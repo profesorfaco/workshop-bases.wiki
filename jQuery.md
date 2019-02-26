@@ -18,7 +18,7 @@ Por ejemplo, el sujeto puede ser un título primario (h1), al que se le puede pi
 
 - - - - - - -
 
-Para más información, se recomienda consultar:
+#### Para más información, se recomienda consultar:
 
 - [How jQuery Works](https://learn.jquery.com/about-jquery/how-jquery-works/)
 
