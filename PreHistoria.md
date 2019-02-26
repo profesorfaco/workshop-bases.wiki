@@ -4,7 +4,7 @@ En 1989, trabajando por una mejor manera de intercambiar información entre inve
 - el [HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto), un protocolo para regular las relaciones entre cliente y servidor; y
 - la [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme), una referencia para un recurso que puede corresponder a un archivo en un servidor.
 
-En marzo de 2018 la Web cumple 29 años, pero la ambición por llegar a todo lo ancho del mundo cumple 28. Fue en noviembre de 1990 cuando el mismo Tim Berners-Lee desarrolló WorldWideWeb, el primer navegador Web: el primer sofware que permitía ver páginas Web.
+En marzo de 2019 la Web cumple 30 años, pero la ambición por llegar a todo lo ancho del mundo cumple 29. Fue en noviembre de 1990 cuando el mismo Tim Berners-Lee desarrolló WorldWideWeb, el primer navegador Web: el primer sofware que permitía ver páginas Web.
 
 ![WorldWideWeb era, en 1990, la única manera de ver y editar la Web.](https://www.w3.org/History/1994/WWW/Journals/CACM/screensnap2_24c.gif)
 
