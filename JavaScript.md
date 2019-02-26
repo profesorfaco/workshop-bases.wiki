@@ -16,6 +16,6 @@ Al terminar esta primera clase, cada estudiante pondrá en línea, mediante GitH
 
 - [JavaScript for Beginner](http://xahlee.info/js/js_basics_index.html)
 
-- [JavaScript Tutorial](https://www.w3schools.com/js/)
+- [JavaScript para Gatos](https://jsparagatos.com/)
 
-- [Referencia de JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia)
+- [JavaScript Tutorial](https://www.w3schools.com/js/)
