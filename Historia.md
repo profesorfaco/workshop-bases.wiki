@@ -28,7 +28,7 @@ Estos modos son comparados en un conocido diagramas aportado por Jesse James Gar
 
 ![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
 
-De la web orientada a las tareas surgieron las tecnologías del e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon)
+De la web orientada a las tareas surgieron las tecnologías del e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon):
 
 ![](https://static.techspot.com/images2/news/bigimage/2017/10/2017-10-19-image-26.jpg)
 
