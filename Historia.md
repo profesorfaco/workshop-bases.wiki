@@ -32,4 +32,6 @@ De la web orientada a las tareas surgieron las tecnologías del e-commerce, los 
 
 ![](https://static.techspot.com/images2/news/bigimage/2017/10/2017-10-19-image-26.jpg)
 
-Parte importante del cambio de la web orientada a tareas se debe a la aparición de los teléfonos inteligentes con sus Apps y el avance de la cobertura de red móvil (2G, 3G, 4G, 5G). En este proceso de cambio comienza a retirarse la urgencia por desarrollar Apps Móviles, toda vez que las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es) comienza a reinterpretar las ventajas de la tecnología que se lleva en el bolsillo, con la tecnología de la web orientada a las tareas.
+Parte importante del cambio de la web orientada a tareas se debe a la aparición de los teléfonos inteligentes con sus Apps y el avance de la cobertura de red móvil (2G, 3G, 4G, 5G). 
+
+En lo más reciente de este proceso de cambio, comienzan a retirarse las urgencias por desarrollar Apps Móviles, toda vez que las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es) comienza a reinterpretar las ventajas de la tecnología móviles, con la tecnología de la web orientada a las tareas.
