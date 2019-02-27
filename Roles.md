@@ -1,6 +1,6 @@
-**En la actualidad, los procesos de producción en web involucran a roles distintos del "webmaster" y el "programador" de principios de siglo.**
+**En la actualidad, el desarrollo de sitios y aplicaciones web implica relaciones muy distintas de las que pueden suponer un diseñador que busca a última hora a un programador (para que haga funcionar algo bonito), o un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
 
-Para caracterizar los roles más actuales, podemos apoyarnos en lo que establece el [área de Diseño de Google](https://careers.google.com/teams/design/):
+Si nos enfocamos solamente en el diseño, podemos encontrar distintos roles. Para caracterizar estos roles podemos apoyarnos en las actuales definiciones del [área de Diseño de Google](https://careers.google.com/teams/design/):
 
 - **UX Engineer**. Es quien produce la síntesis entre diseño y desarrollo. Le da vida a los conceptos más innovadores de Google mediante diseño e ingeniería front-end.
 
