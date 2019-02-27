@@ -12,13 +12,44 @@ Luego, para utilizar esta biblioteca hay que recordar que, en una oración, el s
 
 ```$("sujeto").predicado();```
 
-Por ejemplo, el sujeto puede ser un título primario (h1), al que se le puede pintar de rojo (#ff0000):  
+Así, por ejemplo, puedo escribir `$(".test").hide()` para indicar que quiero esconder (*hide*) a todos los elementos con clase `test`. ¿Pero bajo qué condiciones quiero esconderlos? Esa condición aún no la defino, y podría hacerlo de la siguiente manera:
+ 
+```
+$("button").click(function(){
+  $(".test").hide(1000);
+});
+```
 
-```$("h1").css("color","#ff0000");``` 
+Allí tenemos dos "oraciones". La primera tiene como sujeto a cualquier botón (*button*) y la segunda tiene como sujeto a cualquier elemento de clase *test*. El predicado de la primera es "hacer click" (*click*), mientras el predicado de la segunda es "esconder" (*hide*). Si nos fijamos en los paréntesis `({` y `})`, podemos notar que la segunda oración depende de la primera, con lo que se realizará la acción de la segunda sí y sólo sí se realiza la acción de la primera.
+
+A propósito de paréntesis, una recomendación: Escribir las "oraciones" de jQuery en un contexto que asegure que el documento esté completamente cargado
+
+```
+$(document).ready(function(){
+
+  // aquí dentro irían todas las "oraciones" de jQuery que necesitemos.
+
+});
+```
+
+Si juntamos todo lo expuesto, tenemos lo siguiente: 
+
+```
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  $("button").click(function(){
+    $(".test").hide(1000);
+  });
+});
+</script>
+```
 
 - - - - - - -
 
 #### Para más información, se recomienda consultar:
+
+- [Curso gratis de jQuery](https://codigofacilito.com/cursos/jquery)
 
 - [How jQuery Works](https://learn.jquery.com/about-jquery/how-jquery-works/)
 
