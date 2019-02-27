@@ -62,7 +62,7 @@ La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OP
 
 En este rol, quien diseña puede hacerlo desde el código, sin ser, necesariamente, programador(a). HTML, CSS, JavaScript y cafeína son claves en FrontEnd. Diseño UC cuenta con un OPR de FrontEnd, se llama Diseño y Nuevos Medios, su sigla es DNO037.
 
-**Corresponde agregar que, en los proyectos más complejos, FrontEnd se complementa con BackEnd, este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un FrontEnd Gepetto deja a Pinocho listo para que un BackEnd Hada Madrina le dé vida**.
+**Corresponde agregar que, en los proyectos más complejos, FrontEnd se complementa con BackEnd. Presentado en analogía, un FrontEnd Gepetto deja a Pinocho listo para que un BackEnd Hada Madrina le dé vida**.
 
 Difícilmente se puede encontrar a un(a) diseñador(a) en el rol del BackEnd. Si eso ocurriera, le convendría denominarse Fullstack, toda vez que le son familiares las facetas del FrontEnd y del BackEnd, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
 
