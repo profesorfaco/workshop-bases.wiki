@@ -54,7 +54,7 @@ La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OP
 
 - - - - - - - - 
 
-#### Front(End)
+#### Desarrollador(a) FrontEnd
 
 ![](https://cdn-images-1.medium.com/max/1920/1*RNkyx-Zq7w61eR74nMYgnA.jpeg)
 
