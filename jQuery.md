@@ -14,7 +14,7 @@ Luego, para utilizar esta biblioteca hay que recordar que, en una oración, el s
 
 Por ejemplo, el sujeto puede ser un título primario (h1), al que se le puede pintar de rojo (#ff0000):  
 
-```$("h1").css("color","#ff0000")``` 
+```$("h1").css("color","#ff0000");``` 
 
 - - - - - - -
 
