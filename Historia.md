@@ -23,14 +23,15 @@ En paralelo al desarrollo de funciones, también se proponían modos de mejorar 
 Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de desarrollo web:
 
 - orientadas a la información, con **sitios web** como sistema de hipertexto; y
+
 - orientadas a las tareas, con **aplicaciones web** como interfaz de software.
 
 ![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
 
-De la web orientada a las tareas surgieron las tecnologías de e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon)
+De la web orientada a las tareas surgieron las tecnologías del e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon)
 
 ![](https://static.techspot.com/images2/news/bigimage/2017/10/2017-10-19-image-26.jpg)
 
-Parte importante de el cambio de la web se debe a la aparición de los teléfonos inteligentes con sus aplicaciones y el avance de la cobertura de red móvil (2G, 3G, 4G).
+Parte importante del cambio de la web se debe a la aparición de los teléfonos inteligentes con sus aplicaciones y el avance de la cobertura de red móvil (2G, 3G, 4G).
 
 Lo que durante los últimos años separó a las aplicaciones web (desarrolladas para todo dispositivo que disponga de un navegador) de las aplicaciones móviles (desarrolladas para cada sistema operativo de dispositivo móvil que se mantenga en el mercado), podría reencontrarse con el avance de las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es).
