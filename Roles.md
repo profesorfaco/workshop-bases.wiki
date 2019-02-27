@@ -4,7 +4,7 @@
 
 **- un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
 
-Las relaciones actuales implican colaboración permanente, donde quien diseña puede hacerlo desde distintos roles. Para caracterizar estos roles podemos comenzar revisando las actuales definiciones de carreras en el [área de Diseño de Google](https://careers.google.com/teams/design/):
+Las relaciones actuales implican colaboración permanente. En colaboración permanente, quien diseña puede hacerlo desde distintos roles. Para caracterizar estos roles podemos comenzar revisando las actuales definiciones de carreras en el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
 - **UX Engineer**. Es quien produce la síntesis entre diseño y desarrollo. Le da vida a los conceptos más innovadores de Google mediante diseño e ingeniería front-end.
 
