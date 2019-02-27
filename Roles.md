@@ -2,7 +2,7 @@
 
 - **un diseñador que busca a última hora a un programador (para que haga funcionar algo bonito); o** 
 
-- **un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
+- **un programador que busca a última hora a un diseñador (para que haga bonito algo que ya está funcionando).** 
 
 El desarrollo de sitios y aplicaciones web implica colaboración permanente que busca aportar, por diversas vías digitales, las mejores experiencias en beneficio de las personas y las marcas. 
 
