@@ -26,6 +26,8 @@ Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de
 
 - orientadas a las tareas, con **aplicaciones web** como interfaz de software.
 
+Estos modos son comparados en un conocido diagramas aportado por Jesse James Garret:
+
 ![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
 
 De la web orientada a las tareas surgieron las tecnologías del e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon)
@@ -34,4 +36,4 @@ De la web orientada a las tareas surgieron las tecnologías del e-commerce, los 
 
 Parte importante del cambio de la web orientada a tareas se debe a la aparición de los teléfonos inteligentes con sus Apps y el avance de la cobertura de red móvil (2G, 3G, 4G, 5G). 
 
-En lo más reciente de este proceso de cambio, comienzan a retirarse las urgencias por desarrollar Apps Móviles, toda vez que las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es) comienza a reinterpretar las ventajas de la tecnología móviles, con la tecnología de la web orientada a las tareas.
+En lo más reciente de este proceso de cambio, comienzan a retirarse las urgencias por desarrollar Apps Móviles, toda vez que las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es) comienza a reinterpretar las ventajas de estas tecnología móviles, con la ventajas de la web.
