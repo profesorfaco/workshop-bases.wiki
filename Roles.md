@@ -52,7 +52,7 @@ Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un O
 
 En este rol, quien diseña aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Con esto se encarga de darle una forma bien definida a lo que recibe del UX. Luego, esta forma se la entrega al FrontEnd. 
 
-La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores de diseño gráfico y comunicación visual del nivel de Francisco Gálvez, Rodrigo Ramírez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates", "UI Design Inspiration", etc.   
+La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores de diseño gráfico y comunicación visual del nivel de Francisco Gálvez, Rodrigo Ramírez, Sergio Ramírez, Ximena Ulibarri, Sergio Valderrama, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates", "UI Design Inspiration", etc.   
 
 - - - - - - - - 
 
