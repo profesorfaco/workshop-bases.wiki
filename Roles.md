@@ -4,7 +4,9 @@
 
 - **un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
 
-El desarrollo de sitios y aplicaciones web implica colaboración permanente que busca aportar, por diversas vías digitales, las mejores experiencias en beneficio de las personas y las marcas. En esta colaboración permanente, quien diseña puede hacerlo desde distintos lugares, cumpliendo distintos roles. Para caracterizar estos roles podemos comenzar revisando las actuales definiciones de carreras en el [área de Diseño de Google](https://careers.google.com/teams/design/):
+El desarrollo de sitios y aplicaciones web implica colaboración permanente que busca aportar, por diversas vías digitales, las mejores experiencias en beneficio de las personas y las marcas. 
+
+En esta colaboración permanente, quien diseña puede hacerlo desde distintos lugares, cumpliendo distintos roles. Para caracterizar estos roles podemos comenzar revisando las actuales definiciones de carreras en el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
 - **UX Engineer**. Es quien produce la síntesis entre diseño y desarrollo. Le da vida a los conceptos más innovadores de Google mediante diseño e ingeniería front-end.
 
