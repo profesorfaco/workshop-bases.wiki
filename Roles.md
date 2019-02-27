@@ -1,8 +1,8 @@
 **En la actualidad, el desarrollo de sitios y aplicaciones web implica relaciones distintas de las que pueden suponer** 
 
-**- un diseñador que busca a última hora a un programador (para que haga funcionar algo bonito); o** 
+- **un diseñador que busca a última hora a un programador (para que haga funcionar algo bonito); o** 
 
-**- un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
+- **un programador que busca a última hora a un diseñador (para haga bonito algo que ya funciona).** 
 
 Las relaciones actuales implican colaboración permanente. En colaboración permanente, quien diseña puede hacerlo desde distintos roles. Para caracterizar estos roles podemos comenzar revisando las actuales definiciones de carreras en el [área de Diseño de Google](https://careers.google.com/teams/design/):
 
