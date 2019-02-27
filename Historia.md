@@ -20,15 +20,17 @@ Con esta potente partida, distintos programadores vislumbraron la necesidad de s
 
 En paralelo al desarrollo de funciones, también se proponían modos de mejorar la presentación de las páginas web sin sobrecargar el HTML. La propuesta que se convirtió en estándar fue la de [CSS (Cascading Stylesheets)](https://es.wikipedia.org/wiki/Hoja_de_estilos_en_cascada), un lenguaje descriptivo que permite controlar estilo y formato de las páginas web.
 
-Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de hacer páginas web:
+Con estas tecnologías, para el año 2000 ya podrían diferenciarse dos modos de desarrollo web:
 
 - orientadas a la información, con **sitios web** como sistema de hipertexto; y
 - orientadas a las tareas, con **aplicaciones web** como interfaz de software.
 
 ![](https://i.pinimg.com/originals/b3/66/ce/b366cec6b0658bbb7baa329aec69906e.jpg)
 
-Es poco probable que ustedes hayan perdido tiempo cargando algún sitio web hecho en Flash. Es muy probable es que Fotolog, MySpace y Blogger suenen a historias de papás, tíos o hermanos mayores.
+De la web orientada a las tareas surgieron las tecnologías de e-commerce, los blogs, y las primeras redes sociales (Fotolog, Flickr, Facebook). Pero el tiempo ha pasado, y estas tecnologías han cambiado tanto como Jeff Bezos (el creador de Amazon)
 
-Por sus edades, están más cerca de recordar sus primeras aplicaciones móviles para smartphones y tablets. Aplicaciones que permiten, hasta hoy en día, hacer publicaciones web tan breves como un clic en “me gusta”.
+![](https://static.techspot.com/images2/news/bigimage/2017/10/2017-10-19-image-26.jpg)
 
-Prontamente, si es que la insistencia de Google da resultado, se encontrarán con un tercer modo de hacer web: [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es), pero, por ahora, no hablaremos de ello.
+Parte importante de el cambio de la web se debe a la aparición de los teléfonos inteligentes con sus aplicaciones y el avance de la cobertura de red móvil (2G, 3G, 4G).
+
+Lo que durante los últimos años separó a las aplicaciones web (desarrolladas para todo dispositivo que disponga de un navegador) de las aplicaciones móviles (desarrolladas para cada sistema operativo de dispositivo móvil que se mantenga en el mercado), podría reencontrarse con el avance de las [Progressive Web Apps](https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/?hl=es).
