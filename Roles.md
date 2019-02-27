@@ -46,7 +46,7 @@ Lápiz, papel y habilidades blandas son claves en UX. Diseño UC cuenta con un O
 
 En este rol, quien diseña aprovecha sus herramientas de comunicación visual, mediante la definición y distribución de elementos en pantalla. Con esto se encarga de darle una forma bien definida a lo que recibe del UX. Luego, esta forma se la entrega al FrontEnd. 
 
-La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores de diseño gráfico y comunicación visual del nivel de Francisco Gálvez, Rodrigo Ramírez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates", y (3) otras tantas que dependen de [tendencias de diseño, creatividad e innovación en web](https://www.awwwards.com/).  
+La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OPR de UI, pero eso no debería preocuparles, si consideran que (1) hay profesores de diseño gráfico y comunicación visual del nivel de Francisco Gálvez, Rodrigo Ramírez, Sergio Ramírez, Sergio Valderrama, Ximena Ulibarri, y (2) hay muchas cosas que pueden resolver con consulta a Google: "Free UI Kits and Templates", "UI Design Inspiration", etc.   
 
 - - - - - - - - 
 
@@ -54,13 +54,11 @@ La perfección a nivel de pixeles es clave en UI. Diseño UC no cuenta con un OP
 
 ![](https://cdn-images-1.medium.com/max/1920/1*RNkyx-Zq7w61eR74nMYgnA.jpeg)
 
-En este rol encontramos al diseñador que sabe, y le gusta, escribir en código, sin ser programador. Ellos se encargan de implementar lo que determine el UI.
-
-HTML, CSS, JavaScript y cafeína son claves en FrontEnd. Diseño UC cuenta con un OPR de FrontEnd, se llama Diseño y Nuevos Medios, su sigla es DNO037.
+En este rol, quien diseña puede hacerlo desde el código, sin ser, necesariamente, programador(a). HTML, CSS, JavaScript y cafeína son claves en FrontEnd. Diseño UC cuenta con un OPR de FrontEnd, se llama Diseño y Nuevos Medios, su sigla es DNO037.
 
 **Corresponde agregar que, en los proyectos más complejos, FrontEnd se complementa con BackEnd, este último es el que se encarga de lo que va por detrás de lo que ve el usuario. Presentado en analogía, un FrontEnd Gepetto deja a Pinocho listo para que un BackEnd Hada Madrina le dé vida**.
 
-Difícilmente se puede encontrar a un diseñador en BackEnd. Si eso ocurriera, le convendría denominarse Fullstack, toda vez que le son familiares las facetas del FrontEnd y del BackEnd, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
+Difícilmente se puede encontrar a un(a) diseñador(a) en el rol del BackEnd. Si eso ocurriera, le convendría denominarse Fullstack, toda vez que le son familiares las facetas del FrontEnd y del BackEnd, además de los diferentes sistemas operativos y componentes que quedan en medio de esas fronteras.
 
 - - - - - - - - 
 
