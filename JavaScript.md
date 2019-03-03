@@ -2,7 +2,7 @@
 
 Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta, no modifica directamente el código fuente de la página web sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
-JavaScript se puede incluir en los elementos HTML, como variable de un atributo. 
+JavaScript se puede incluir en los elementos HTML, como variable de un atributo: 
 
 ```
 <button onclick="alert('Soy una alerta');">Soy un botón</button>
@@ -25,7 +25,8 @@ Y en el segundo caso:
 <button onclick="esto()">Soy un botón</button>
 <script src="vinculado.js"></script>
 ```
-**Por tiempo, no vamos a profundizar en programación. Solo vamos a explorar algunas nociones básicas revisando algunos "trucos" de JavaScript que han sido incluidos en un [documento HTML](https://profesorfaco.github.io/bases/index.html).
+
+Una vez incluido en la página web, con este lenguaje, redactado por la "ortografía" y "gramática" correspondiente, podemos crear programas que serán ejecutados en un navegador.
 
 - - - - - - -
 
