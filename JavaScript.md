@@ -2,11 +2,30 @@
 
 Cuando [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide) se ejecuta, no modifica directamente el código fuente de la página web sino que el [DOM](https://es.wikipedia.org/wiki/Document_Object_Model) de la misma. Nosotros podemos seguirle la pista a esta ejecución mediante la [Consola de JavaScript](https://transferwise.com/es/help/article/2247654/tecnico-navegador/como-abrir-la-consola-de-tu-navegador) que incluyen los navegadores.
 
-JavaScript se puede incluir en los elementos HTML, como variable de un atributo. También se puede incluir o vincular entre <code>&lt;script&gt;&lt;/script&gt;</code>.</p>
+JavaScript se puede incluir en los elementos HTML, como variable de un atributo. 
 
-**No vamos a profundizar en programación. Solo vamos a explorar algunas nociones básicas revisando algunos "trucos" de JavaScript que han sido incluidos en un [documento HTML](https://profesorfaco.github.io/modulo-web/index.html), en donde también se ha incluido algo de CSS.**
+```
+<button onclick="alert('Soy una alerta');">Soy un botón</button>
+```
 
-Al terminar esta primera clase, cada estudiante pondrá en línea, mediante GitHub pages, el [documento HTML](https://profesorfaco.github.io/modulo-web/index.html) recién referido, esto después de haberle hecho algunas modificaciones. Así podremos contar con evidencia de lo aprendido, para ajustar la partida de la segunda clase.
+También se puede incluir o vincular entre <code>&lt;script&gt;&lt;/script&gt;</code>. En el primer caso:
+
+```
+<button onclick="esto()">Soy un botón</button>
+<script>
+	function esto(){
+		alert("Soy una alerta");
+	}
+</script>
+```
+
+Y en el segundo caso: 
+
+```
+<button onclick="esto()">Soy un botón</button>
+<script src="vinculado.js"></script>
+```
+**Por tiempo, no vamos a profundizar en programación. Solo vamos a explorar algunas nociones básicas revisando algunos "trucos" de JavaScript que han sido incluidos en un [documento HTML](https://profesorfaco.github.io/bases/index.html).
 
 - - - - - - -
 
