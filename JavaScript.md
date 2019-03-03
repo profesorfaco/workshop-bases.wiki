@@ -26,7 +26,7 @@ Y en el segundo caso:
 <script src="vinculado.js"></script>
 ```
 
-Una vez incluido en la página web, con este lenguaje, redactado por la "ortografía" y "gramática" correspondiente, podemos crear programas que serán ejecutados en un navegador.
+Una vez incluido en la página web, con este lenguaje, redactado con la "ortografía" y "gramática" correspondientes, podemos crear programas que serán ejecutados en el navegador en el que se visualice la página.
 
 - - - - - - -
 
