@@ -4,11 +4,11 @@ En 1989, trabajando por una mejor manera de intercambiar información entre inve
 - el [HTTP](https://es.wikipedia.org/wiki/Protocolo_de_transferencia_de_hipertexto), un protocolo para regular las relaciones entre cliente y servidor; y
 - la [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme), una referencia para un recurso que puede corresponder a un archivo en un servidor.
 
-En marzo de 2019 la Web cumple 30 años, pero la ambición por llegar a todo lo ancho del mundo cumple 29. Fue en noviembre de 1990 cuando el mismo Tim Berners-Lee desarrolló WorldWideWeb, el primer navegador Web: el primer sofware que permitía ver páginas Web.
+En [marzo de 2019 la Web cumple 30 años](https://www.google.com/doodles/30th-anniversary-of-the-world-wide-web), pero la ambición por llegar a todo lo ancho del mundo hace su cambio de folio en 2020; fue en noviembre de 1990 cuando el mismo Tim Berners-Lee desarrolló WorldWideWeb, el primer navegador Web: el primer software que permitía ver páginas Web.
 
 ![WorldWideWeb era, en 1990, la única manera de ver y editar la Web.](https://www.w3.org/History/1994/WWW/Journals/CACM/screensnap2_24c.gif)
 
-**En 1992, aprovechando el millón de computadoras ya conectadas a Internet, Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**. Luego, en 1994 se realizó la [primera conferencia internacional de la WWW](http://www94.web.cern.ch/WWW94/). En 1995 la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet.
+**En 1992, aprovechando el millón de computadoras ya conectadas a Internet, la Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**. Luego, en 1994 se realizó la [primera conferencia internacional de la WWW](http://www94.web.cern.ch/WWW94/), donde se premió a los primeros creadores de la Web con [relojes Chromachron](http://www94.web.cern.ch/WWW94/Awards0529.html). Un año más tarde, la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet, que podrían hacer uso de la WWW.
 
 Con esta potente partida, distintos programadores vislumbraron la necesidad de sumar funcionalidades a lo que era simplemente descripción:
 
