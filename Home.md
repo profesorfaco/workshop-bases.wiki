@@ -1,6 +1,6 @@
 **En este Wiki podrás encontrar:** 
 
-- Una breve [historia](https://github.com/profesorfaco/bases/wiki/PreHistoria) de la Web.
+- Una breve [historia](https://github.com/profesorfaco/bases/wiki/Historia) de la Web.
 
 - Apuntes sobre los principales [roles](https://github.com/profesorfaco/bases/wiki/Roles) del diseñador en el desarrollo de sitios y aplicaciones Web.
 
