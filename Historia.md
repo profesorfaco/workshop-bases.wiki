@@ -8,7 +8,7 @@ En [marzo de 2019 la Web cumple 30 años](https://www.google.com/doodles/30th-an
 
 ![WorldWideWeb era, en 1990, la única manera de ver y editar la Web.](https://www.w3.org/History/1994/WWW/Journals/CACM/screensnap2_24c.gif)
 
-**En 1992, aprovechando el millón de computadoras ya conectadas a Internet, la Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**. Luego, en 1994 se realizó la [primera conferencia internacional de la WWW](http://www94.web.cern.ch/WWW94/), donde se premió a los primeros creadores de la Web con [relojes Chromachron](http://www94.web.cern.ch/WWW94/Awards0529.html). Un año más tarde, la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet, que podrían hacer uso de la WWW.
+**En 1992, aprovechando el millón de computadoras ya conectadas a Internet, la Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**. Luego, en 1994 se realizó la [primera conferencia internacional de la WWW](http://www94.web.cern.ch/WWW94/), donde se premió a algunos pioneros con [relojes Chromachron](http://www94.web.cern.ch/WWW94/Awards0529.html). Un año más tarde, la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet, que podrían hacer uso de la WWW.
 
 Con esta potente partida, distintos programadores vislumbraron la necesidad de sumar funcionalidades a lo que era simplemente descripción:
 
