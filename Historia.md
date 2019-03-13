@@ -10,7 +10,7 @@ En [marzo de 2019 la Web cumple 30 años](https://www.google.com/doodles/30th-an
 
 **En 1992, aprovechando el millón de computadoras ya conectadas a Internet, la Word Wide Web (con las palabras separadas y abreviada como WWW) comenzó a ser el nombre de una red informática mundial**. Luego, en 1994 se realizó la [primera conferencia internacional de la WWW](http://www94.web.cern.ch/WWW94/), donde se premió a algunos pioneros con [relojes Chromachron](http://www94.web.cern.ch/WWW94/Awards0529.html). Un año más tarde, la WWW fue uno de los temas principales en la Cumbre del G7. Y en 1996 ya eran 10 millones de computadoras conectadas a Internet, que podrían hacer uso de la WWW.
 
-Un reportaje en [Qué Pasa](https://www.latercera.com/que-pasa/noticia/los-primeros-sitios-web-chilenos/566994), indica: 
+Francisco Corvalán escribe en [Qué Pasa](https://www.latercera.com/que-pasa/noticia/los-primeros-sitios-web-chilenos/566994): 
 
 > Si bien, el desarrollo de los sitios web ya estaba en curso durante la década del noventa, no fue sino hasta el fin de milenio cuando proliferó la creación de plataformas web en Chile. En nic.cl, sitio encargado de la administración del registro de nombres de dominio .”CL”, establecen que los primeros sitios que se instalaron de forma comercial, lo hicieron a partir de 1997.
 
